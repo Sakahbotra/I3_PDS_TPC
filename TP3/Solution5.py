@@ -12,7 +12,7 @@ print(cs_young[["name", "major", "age"]])
 
 #Step 3. Students from Siem Reap or Kampot: isin() checks each value against a list.  
 south = df[df["city"].isin(["Siem Reap", "Kampot"])]
-print("Siemp Reap or Kampot:", south["name"])
+print("Siemp Reap or Kampot:", south["name"].tolist())
 
 #Step 4. The 3 best students: sort by GPA from high to low and keep the first 3 rows.  
 print(df.sort_values("gpa", ascending=False).head(3)[["name", "gpa"]])
